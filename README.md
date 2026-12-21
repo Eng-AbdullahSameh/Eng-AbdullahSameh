@@ -89,7 +89,7 @@ Authentication, dashboards, admin panels, REST APIs and SQL schemas, built to be
 
 ### 🌐 Portfolio · Personal Site
 
-<a href="https://eng-abdullahsameh.github.io/abdullah-portfolio/"><img src="https://img.shields.io/badge/Live-eng--abdullahsameh.github.io-000000?style=flat-square&logo=githubpages&logoColor=white" alt="Live" /></a>
+<a href="https://abdullahsameh.vercel.app"><img src="https://img.shields.io/badge/Live-abdullahsameh.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live" /></a>
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
@@ -174,5 +174,4 @@ A small, beginner-friendly table widget for Tkinter. Published because I needed 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=100&section=footer" width="100%" />
 
 </div>
-
 
